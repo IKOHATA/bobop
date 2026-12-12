@@ -1,7 +1,7 @@
-# Body-Ordered Bond-Order Potential (BOBOP) for Robust Extrapolation of Potential Energy Surfaces
+# Body-ordered bond-order potential (BOBOP) for robust extrapolation of potential energy surfaces
 
 ## Description
-PyTorch implementation of Body-Ordered Bond-Order Potential
+PyTorch implementation of body-ordered bond-order potential
 
 ## Requirement
 - Python 3.10 or later
